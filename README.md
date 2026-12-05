@@ -129,7 +129,7 @@ CHECKIN_TARGET_TIME=10:00
 ```bash
 python app.py
 ```
-RingCare will start on **http://127.0.0.1:5000**. Open your browser to access the dashboard!
+RingCare will start on **https://ringcareamazon-1.onrender.com**. Open your browser to access the dashboard!
 
 ---
 
