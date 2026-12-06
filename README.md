@@ -1,4 +1,5 @@
-# RingCare 🛡️
+# Amazon Developer Hackathon
+## RingCare 
 > **Elderly & Accessibility Care Monitoring on the Ring Partner API (Amazon Vision API)**
 
 RingCare is an assistive caregiving platform built directly on the **Ring Partner API** (Amazon Vision API). Designed to help families look after an elderly or disabled relative using their Ring doorbells and cameras, RingCare solves three critical safety challenges:
